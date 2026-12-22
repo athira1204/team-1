@@ -7,16 +7,20 @@ class Main
     {
         Scanner sc = new Scanner(System.in);
 
-        System.out.print("Enter a string: ");
-        String str = sc.nextLine();
+        System.out.print("Enter a number: ");
+        int num = sc.nextInt();
 
-        String rev = "";
+        int rev = 0;
 
-        for(int i = str.length()-1; i >= 0; i--)
+        while(num > 0)
         {
-            rev = rev + str.charAt(i);
+            int digit = num % 10;
+            rev = rev * 10 + digit;
+            num = num / 10;
         }
 
-        System.out.println("Reversed string: " + rev);
+        System.out.println("Reverse number: " + rev);
     }
 }
+
+
